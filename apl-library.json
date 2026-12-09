@@ -1,20 +1,20 @@
 {
-  "name": "semhash",
-  "package": "semhash",
-  "version": "1.0.0",
-  "title": "مكتبة semhash — مكتبة semhash للغة APL للغة APL",
-  "description": "مكتبة semhash للغة APL. كلمات عربية للغة APL تلف حزمة semhash.",
-  "entry": "semhash_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "semhash"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "semhash"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-semhash"
+ "name": "semhash",
+ "package": "semhash",
+ "version": "1.0.0",
+ "title": "مكتبة semhash للغة APL",
+ "description": "مكتبة semhash للغة APL. كلمات عربية للغة APL تلف حزمة semhash.",
+ "entry": "semhash_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "semhash"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "semhash"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-semhash"
 }
